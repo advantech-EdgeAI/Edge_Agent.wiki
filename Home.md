@@ -6,10 +6,10 @@ Welcome to the Advantech Edge Agent wiki! 🌏
 
 ### Practical Examples
 
-* Door Opened Detection
-* Factory Outfit Detection
-* Smoke and Fire Dectection
-* Clearance Space Detection
+* [Door Opened Detection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Door-Opened-Detection)
+* [Factory Outfit Detection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Factory-Outfit-Detection)
+* [Smoke and Fire Dectection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Smoke-and-Fire-Dectection)
+* [Clearance Space Detection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Clearance-Space-Detection)
 * Enhance VLM with RAG
 
 
