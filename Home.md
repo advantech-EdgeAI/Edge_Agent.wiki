@@ -10,7 +10,7 @@ Welcome to the Advantech Edge Agent wiki! 🌏
 * [Factory Outfit Detection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Factory-Outfit-Detection)
 * [Smoke and Fire Dectection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Smoke-and-Fire-Dectection)
 * [Clearance Space Detection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Clearance-Space-Detection)
-* Enhance VLM with RAG
+* [Enhance VLM with RAG](https://github.com/advantech-EdgeAI/edge_agent/wiki/Enhance-VLM-with-RAG)
 
 
 
