@@ -1,6 +1,4 @@
-# Edge Agent Toolbar Overview
-
-This section introduces the functions of each node in the Edge Agent toolbar.
+This page introduces the functions of each node in the Edge Agent toolbar.
 
 ## LLM
 
