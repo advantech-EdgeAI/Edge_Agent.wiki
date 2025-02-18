@@ -90,7 +90,7 @@ Configure the settings as follows:
 
 Right-click and select presets, then choose `PiperTTS` to activate the text-to-speech system.
 
-### 10. TextStream
+### TextStream
 
 In the "LLM" section of the toolbar, locate and select the "TextStream Node."
 
