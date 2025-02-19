@@ -12,7 +12,18 @@ Welcome to the Advantech Edge Agent wiki! 🌏
 * [Clearance Space Detection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Clearance-Space-Detection)
 * [Enhance VLM with RAG](https://github.com/advantech-EdgeAI/edge_agent/wiki/Enhance-VLM-with-RAG)
 
+### Reference
 
+1. NVIDIA Jetson Generative AI Lab, <https://www.jetson-ai-lab.com/index.html>
+1. Containers for NVIDIA Jetson, <https://github.com/dusty-nv/jetson-containers>
+1. Docker, <https://docker.com/>
+1. Python, <https://www.python.org/>
+1. Agent studio, <https://www.jetson-ai-lab.com/agent_studio.html>
 
+### Terms and Definition
+
+* VLM: Vision Language Model
+* MLC: Machine Learning Compilation
+* V4L2: Video4Linux Version 2
 
 
