@@ -12,6 +12,11 @@ Welcome to the Advantech Edge Agent wiki! 🌏
 * [Clearance Space Detection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Clearance-Space-Detection)
 * [Enhance VLM with RAG](https://github.com/advantech-EdgeAI/edge_agent/wiki/Enhance-VLM-with-RAG)
 
+### Optional System Setups
+
+* [Test Docker on SSD](https://github.com/advantech-EdgeAI/edge_agent/wiki/Test-Docker-on-SSD)
+* [Disable Apport Reporting](https://github.com/advantech-EdgeAI/edge_agent/wiki/Disable-Apport-Reporting)
+
 ### Reference
 
 1. NVIDIA Jetson Generative AI Lab, <https://www.jetson-ai-lab.com/index.html>
