@@ -1,5 +1,4 @@
-After migrating the Docker directory to an SSD during system setup, it is reasonable to test whether the migration was successful.  
-Follow these steps to verify the disk usage:
+After migrating the Docker directory to an SSD during system setup, it is reasonable to test whether the migration was successful. Follow these steps to verify the disk usage:
 
 1. Open a terminal to monitor disk usage while pulling a Docker image:
 
@@ -13,8 +12,7 @@ Follow these steps to verify the disk usage:
    docker pull ubuntu:22.04
    ```
 
-3. In the first terminal, observe that the disk usage on `/ssd` increases as the container image is downloaded and extracted.  
-   Verify the downloaded image by listing Docker images:
+3. In the first terminal, observe that the disk usage on `/ssd` increases as the container image is downloaded and extracted. Verify the downloaded image by listing Docker images:
 
    ```sh
    docker image ls
