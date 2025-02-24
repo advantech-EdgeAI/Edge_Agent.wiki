@@ -1,4 +1,4 @@
-# [Edge Agent Wiki 🌏](https://github.com/advantech-EdgeAI/edge_agent/wiki)
+## [Edge Agent Wiki 🌏](https://github.com/advantech-EdgeAI/edge_agent/wiki)
 
 ### Edge Agent Feature Details
 * [Edge Agent Toolbar Overview](https://github.com/advantech-EdgeAI/edge_agent/wiki/Edge-Agent-Toolbar-Overview)
