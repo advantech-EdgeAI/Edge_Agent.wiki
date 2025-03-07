@@ -10,7 +10,7 @@ _**Please load Smoke_alert_webrtc_advan/ Fire_alert_webrtc_advan in Presets for 
 
 In the "Video" section of the toolbar, locate and select the "VideoSource Node." Configure the settings as follows:
 
-- **Input**: Select the video file location (Smoke: `/data/videos/demo/Smoke_advan.mp4`, Fire: `/data/videos/demo/Fire_advan.mp4`). Ensure the video is stored in the `jetson-containers` folder.
+- **Input**: Select the video file location (Smoke: `/data/videos/Smoke_advan.mp4`, Fire: `/data/videos/demo/Fire_advan.mp4`). Ensure the video is stored in the `jetson-containers` folder.
 - **Loops**: Set to `-1` for continuous playback.
 
 ### RateLimit
