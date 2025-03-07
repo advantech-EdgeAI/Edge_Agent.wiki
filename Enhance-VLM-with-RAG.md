@@ -18,7 +18,7 @@ The application we are developing is for door status detection. The entire pipel
 
 In the "Video" section of the toolbar, locate and select the "VideoSource Node." Then, configure the following settings:
 
-- **Input**: Select the location of your video (`/data/videos/demo/Door_RAG_advan.mp4`). This video should be located under the same path in the `jetson-containers` folder.
+- **Input**: Select the location of your video (`/data/videos/Door_RAG_advan.mp4`). This video should be located under the same path in the `jetson-containers` folder.
 - **Loops**: Set to `-1` to enable continuous playback of the video.
 
 #### RateLimit
