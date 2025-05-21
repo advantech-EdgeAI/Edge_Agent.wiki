@@ -2,7 +2,9 @@ Welcome to the Advantech Edge Agent wiki! 🌏
 
 ### Edge Agent Feature Details
 
-* [Edge Agent Toolbar Overview](https://github.com/advantech-EdgeAI/edge_agent/wiki/Edge-Agent-Toolbar-Overview)
+Learn more about how each node in the Edge Agent works.
+
+* [v1.1.0 - Edge Agent Toolbar Overview](https://github.com/advantech-EdgeAI/edge_agent/wiki/Edge-Agent-Toolbar-Overview-(v.1.1.0))
 
 ### Practical Examples
 
@@ -19,16 +21,6 @@ Welcome to the Advantech Edge Agent wiki! 🌏
 
 ### Reference
 
-1. NVIDIA Jetson Generative AI Lab, <https://www.jetson-ai-lab.com/index.html>
-1. Containers for NVIDIA Jetson, <https://github.com/dusty-nv/jetson-containers>
-1. Docker, <https://docker.com/>
-1. Python, <https://www.python.org/>
-1. Agent studio, <https://www.jetson-ai-lab.com/agent_studio.html>
-
-### Terms and Definition
-
-* VLM: Vision Language Model
-* MLC: Machine Learning Compilation
-* V4L2: Video4Linux Version 2
-
-
+1. [NVIDIA Jetson AI Lab](https://www.jetson-ai-lab.com/index.html)
+2. [Agent Studio](https://www.jetson-ai-lab.com/agent_studio.html)
+3. [NanoLLM](https://dusty-nv.github.io/NanoLLM/)
