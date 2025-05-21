@@ -1,7 +1,7 @@
 ## [Edge Agent Wiki 🌏](https://github.com/advantech-EdgeAI/edge_agent/wiki)
 
 ### Edge Agent Feature Details
-* [Edge Agent Toolbar Overview](https://github.com/advantech-EdgeAI/edge_agent/wiki/Edge-Agent-Toolbar-Overview)
+* [v1.1.0 - Edge Agent Toolbar Overview](https://github.com/advantech-EdgeAI/edge_agent/wiki/Edge-Agent-Toolbar-Overview-(v.1.1.0))
 
 ### Practical Examples
 * [Door Opened Detection](https://github.com/advantech-EdgeAI/edge_agent/wiki/Door-Opened-Detection)
