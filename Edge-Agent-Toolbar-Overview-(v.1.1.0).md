@@ -1,5 +1,13 @@
 This page introduces the functions of each node in the Edge Agent (v1.1.0) toolbar.
 
+The information in this page is largely adapted from [Nvidia's Agent Studio tutorial page](https://www.jetson-ai-lab.com/agent_studio.html). The features implemented by Advantech are placed under "Tools" section of the toolbar. Tools include:
+
+- OwlVit object detection model
+- One step alert
+- Two step alert
+- Save pictures from alert
+- MQTT publisher
+
 ## LLM
 
 ### **NanoLLM_ICL**
