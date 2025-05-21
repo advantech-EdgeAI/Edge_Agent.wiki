@@ -1,4 +1,4 @@
-This page introduces the functions of each node in the Edge Agent toolbar.
+This page introduces the functions of each node in the Edge Agent (v1.1.0) toolbar.
 
 ## LLM
 
@@ -23,9 +23,9 @@ Also supports ICL (In-Context Learning).
 ### **AutoPrompt_ICL**
 Automatically applies a template when new data arrives. For example, the template `"<image> Describe the image"` tags each incoming image with a text prompt, typically for use with VLMs. AutoPrompt can generate structured messages referencing previous inputs, such as `Image 1: <image> Image 2: <image>` or using `<text>` for the last received text. These recent inputs follow a last-in, first-out (LIFO) sequence.
 
-AutoPrompt_ICL also supports ICL. Users can input images as ICL inputs by enclosing the image path in triple quotes (`'''my_image.png'''`).
+AutoPrompt_ICL also supports In-Context Learning (ICL). Users can input images as ICL inputs by enclosing the image path in triple quotes (`'''my_image.png'''`).
 
-Users can also determine whether to use ROI and set the ROI region.
+Users can also determine whether to use ROI and set the ROI region with coordinates.
 
 ### **UserPrompt**
 Allows text input via keyboard, either through the terminal or a text box in the UI. Additionally, it can load prompts from text or JSON files, which can reference other files for loading.
@@ -46,9 +46,7 @@ Whisper-based streaming speech-to-text using TensorRT ([GitHub repo](https://git
 - `partial`: Rolling transcript of words spoken so far
 
 ### **PiperTTS**
-Piper-based text-to-speech using CUDA and onnxruntime ([GitHub repo](https://github.com/rhasspy/piper)).
-
-Populates a list of available Piper models for download, including speaker voices for multi-speaker models. The default model is `en_US-libritts-high`. Includes controls for voice speed.
+Piper-based text-to-speech using CUDA and onnxruntime ([GitHub repo](https://github.com/rhasspy/piper)). Populates a list of available Piper models for download, including speaker voices for multi-speaker models. The default model is `en_US-libritts-high`. Includes controls for voice speed.
 
 **Inputs:**
 - `str` (individual words, sentences, or entire passages for synthesis)
