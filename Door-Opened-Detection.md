@@ -8,7 +8,7 @@ _Please load Door_alert_webrtc_advan in Presets for quick start._
 
 In the "Video" section of the toolbar, locate and select the "VideoSource Node". Configure it as follows:
 
-- Input: Specify the location of your video (`/data/videos/Door_advan.mkv`). Ensure the video is stored in the jetson-containers folder under the same path.
+- Input: Specify the location of your video (`/data/videos/demo/Door_advan.mkv`). Ensure the video is stored in the jetson-containers folder under the same path.
 - Loops: Set to `-1` to enable continuous playback.
 
 ### RateLimit_1  
