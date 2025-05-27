@@ -8,7 +8,7 @@ Please load Forbidden_zone_alert_webrtc_advan in Presets for quick start.
 
 In the "Video" section of the toolbar, find and select the "VideoSource Node." Configure it as follows:
 
-- **Input**: Set the location of your video to `/data/videos/Forbidden_zone_advan.mp4`. Ensure the video is placed in the same path within the `jetson-containers` folder.
+- **Input**: Set the location of your video to `/data/videos/demo/Forbidden_zone_advan.mp4`. Ensure the video is placed in the same path within the `jetson-containers` folder.
 - **Loops**: Set to `-1` to enable continuous playback of the video.
 
 ### RateLimit
