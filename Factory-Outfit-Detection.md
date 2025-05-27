@@ -8,7 +8,7 @@ _**Please load Attire_det_webrtc_advan in Presets for quick start.**_
 
 In the "Video" section of the toolbar, locate and select the "VideoSource Node." Configure the following settings:
 
-- **Input:** Select the location of your video (`/data/videos/Attire_det_advan.avi`). Ensure this video is stored under the same path in the `jetson-containers` folder.
+- **Input:** Select the location of your video (`/data/videos/demo/Attire_det_advan.avi`). Ensure this video is stored under the same path in the `jetson-containers` folder.
 - **Loops:** Set to `-1` to enable continuous video playback.
 
 ### RateLimit_1
