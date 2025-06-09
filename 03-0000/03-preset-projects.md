@@ -61,7 +61,7 @@ The Edge Agent includes several preset projects to demonstrate its capabilities 
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 3.2<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">How to Load and Run Preset Projects
+## 3.2<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">How to Run Preset Projects
 
 Loading and running the preset projects in the Edge Agent is straightforward. These presets provide a quick way to see the agent's capabilities in action.
 

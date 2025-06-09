@@ -55,7 +55,7 @@
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;&hairsp;[3.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Overview of Preset Project Features](03-preset-projects#31overview-of-preset-project-features)<br>
-&emsp;&ensp;&hairsp;[3.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How to Load and Run Preset Projects](03-preset-projects#32how-to-load-and-run-preset-projects)<br>
+&emsp;&ensp;&hairsp;[3.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How to Run Preset Projects](03-preset-projects#32how-to-run-preset-projects)<br>
 &emsp;&ensp;&hairsp;[3.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Factory Outfit Detection](03.03-preset-projects#33factory-outfit-detection)<br>
 &emsp;&ensp;&hairsp;[3.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Prerequisites](03.03-preset-projects#331prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.03-preset-projects#332pipeline-overview)<br>
