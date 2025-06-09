@@ -19,7 +19,7 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details ><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
-<summary>&emsp;&ensp;&nbsp;<a href="#"><!-- HEAD -->Home</a>
+<summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Advantech Edge Agent](#advantech-edge-agent)<br>
