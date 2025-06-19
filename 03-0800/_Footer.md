@@ -9,9 +9,9 @@
                 <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <img height="30px" src="https://psop.uk/wi-b" alt="Next chapter" title="Next chapter"></a></td>
+                <img height="30px" src="https://psop.uk/wi-b"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <img height="30px" src="https://psop.uk/wi-b" alt="Next chapter" title="Next chapter"></a></td>
+                <img height="30px" src="https://psop.uk/wi-b"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!--- COLOPHON -->

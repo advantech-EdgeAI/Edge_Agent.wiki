@@ -11,18 +11,18 @@
                 <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <img height="30px" src="https://psop.uk/wi-b" alt="Next chapter" title="Next chapter"></a></td>
+                <img height="30px" src="https://psop.uk/wi-b"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <img height="30px" src="https://psop.uk/wi-b" alt="Next chapter" title="Next chapter"></a></td>
+                <img height="30px" src="https://psop.uk/wi-b"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details ><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
 <summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Advantech Edge Agent](#advantech-edge-agent)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](#what-does-this-guide-cover)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the team](#a-note-by-the-team)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Advantech Edge Agent](home#advantech-edge-agent)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](home#what-does-this-guide-cover)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the team](home#a-note-by-the-team)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details ><!-- [SECTION 01]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->

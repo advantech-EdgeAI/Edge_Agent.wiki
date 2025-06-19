@@ -17,12 +17,12 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
-<summary>&emsp;&ensp;&nbsp;<a href="#"><!-- HEAD -->Home</a>
+<summary>&emsp;&ensp;&nbsp;<a href="Home"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Advantech Edge Agent](#advantech-edge-agent)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](#what-does-this-guide-cover)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the team](#a-note-by-the-team)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Advantech Edge Agent](home#advantech-edge-agent)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](home#what-does-this-guide-cover)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the team](home#a-note-by-the-team)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details><!-- [SECTION 01]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
