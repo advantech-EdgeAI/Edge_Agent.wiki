@@ -4,6 +4,8 @@
 
 Advantech Edge Agent, an interactive environment designed for the rapid development, experimentation, and deployment of automation agents, personal assistants, and edge AI systems. Its core purpose is to simplify the creation of complex, multimodal AI applications for edge computing.
 
+<p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/edge_agent_wiki.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_Wiki-1F883D"></a></p>
+
 Key takeaways:
 
 1.  **Foundation:** Advantech Edge Agent is built directly upon NVIDIA's Agent Studio (from the NanoLLM library) and the broader NanoLLM library.
