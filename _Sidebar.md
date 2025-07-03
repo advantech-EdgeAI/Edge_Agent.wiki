@@ -60,42 +60,42 @@
 &emsp;&ensp;&hairsp;[3.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.03-preset-projects#332pipeline-overview)<br>
 &emsp;&ensp;&hairsp;[3.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Key Node Configurations](03.03-preset-projects#333key-node-configurations)<br>
 &emsp;&ensp;&hairsp;[3.3.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Step-by-Step Running Instructions](03.03-preset-projects#334step-by-step-running-instructions)<br>
-&emsp;&ensp;&hairsp;[3.3.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.03-preset-projects#335expected-behavior-&-output)<br>
+&emsp;&ensp;&hairsp;[3.3.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.03-preset-projects#335expected-behavior--output)<br>
 &emsp;&ensp;&hairsp;[3.3.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Troubleshooting](03.03-preset-projects#336troubleshooting)<br>
 &emsp;&ensp;&hairsp;[3.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Smoke and Fire Detection](03.04-preset-projects#34smoke-and-fire-detection)<br>
 &emsp;&ensp;&hairsp;[3.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Prerequisites](03.04-preset-projects#341prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.04-preset-projects#342pipeline-overview)<br>
 &emsp;&ensp;&hairsp;[3.4.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Key Node Configurations](03.04-preset-projects#343key-node-configurations)<br>
 &emsp;&ensp;&hairsp;[3.4.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Step-by-Step Running Instructions](03.04-preset-projects#344step-by-step-running-instructions)<br>
-&emsp;&ensp;&hairsp;[3.4.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.04-preset-projects#345expected-behavior-&-output)<br>
+&emsp;&ensp;&hairsp;[3.4.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.04-preset-projects#345expected-behavior--output)<br>
 &emsp;&ensp;&hairsp;[3.4.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Troubleshooting](03.04-preset-projects#346troubleshooting)<br>
 &emsp;&ensp;&hairsp;[3.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Clearance Space Detection](03.05-preset-projects#35clearance-space-detection)<br>
 &emsp;&ensp;&hairsp;[3.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Prerequisites](03.05-preset-projects#351prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.05-preset-projects#352pipeline-overview)<br>
 &emsp;&ensp;&hairsp;[3.5.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Key Node Configurations](03.05-preset-projects#353key-node-configurations)<br>
 &emsp;&ensp;&hairsp;[3.5.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Step-by-Step Running Instructions](03.05-preset-projects#354step-by-step-running-instructions)<br>
-&emsp;&ensp;&hairsp;[3.5.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.05-preset-projects#355expected-behavior-&-output)<br>
+&emsp;&ensp;&hairsp;[3.5.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.05-preset-projects#355expected-behavior--output)<br>
 &emsp;&ensp;&hairsp;[3.5.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Troubleshooting](03.05-preset-projects#356troubleshooting)<br>
 &emsp;&ensp;&hairsp;[3.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Opened Door Detection](03.06-preset-projects#36opened-door-detection)<br>
 &emsp;&ensp;&hairsp;[3.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Prerequisites](03.06-preset-projects#361prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.6.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.06-preset-projects#362pipeline-overview)<br>
 &emsp;&ensp;&hairsp;[3.6.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Key Node Configurations](03.06-preset-projects#363key-node-configurations)<br>
 &emsp;&ensp;&hairsp;[3.6.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Step-by-Step Running Instructions](03.06-preset-projects#364step-by-step-running-instructions)<br>
-&emsp;&ensp;&hairsp;[3.6.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.06-preset-projects#365expected-behavior-&-output)<br>
+&emsp;&ensp;&hairsp;[3.6.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.06-preset-projects#365expected-behavior--output)<br>
 &emsp;&ensp;&hairsp;[3.6.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Troubleshooting](03.06-preset-projects#366troubleshooting)<br>
 &emsp;&ensp;&hairsp;[3.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Adaptive Door Status Detection](03.07-preset-projects#37adaptive-door-status-detection)<br>
 &emsp;&ensp;&hairsp;[3.7.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Prerequisites](03.07-preset-projects#371prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.7.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.07-preset-projects#372pipeline-overview)<br>
 &emsp;&ensp;&hairsp;[3.7.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Key Node Configurations](03.07-preset-projects#373key-node-configurations)<br>
 &emsp;&ensp;&hairsp;[3.7.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Step-by-Step Running Instructions](03.07-preset-projects#374step-by-step-running-instructions)<br>
-&emsp;&ensp;&hairsp;[3.7.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.07-preset-projects#375expected-behavior-&-output)<br>
+&emsp;&ensp;&hairsp;[3.7.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.07-preset-projects#375expected-behavior--output)<br>
 &emsp;&ensp;&hairsp;[3.7.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Troubleshooting](03.07-preset-projects#376troubleshooting)<br>
 &emsp;&ensp;&hairsp;[3.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;OpenWord FineTune](03.08-preset-projects#38openword-finetune)<br>
 &emsp;&ensp;&hairsp;[3.8.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Prerequisites](03.08-preset-projects#371prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.8.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.07-preset-projects#382pipeline-overview)<br>
 &emsp;&ensp;&hairsp;[3.8.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Key Node Configurations](03.08-preset-projects#383key-node-configurations)<br>
 &emsp;&ensp;&hairsp;[3.8.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Step-by-Step Running Instructions](03.08-preset-projects#384step-by-step-running-instructions)<br>
-&emsp;&ensp;&hairsp;[3.8.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.07-preset-projects#385expected-behavior-&-output)<br>
+&emsp;&ensp;&hairsp;[3.8.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.07-preset-projects#385expected-behavior--output)<br>
 &emsp;&ensp;&hairsp;[3.8.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Troubleshooting](03.08-preset-projects#386troubleshooting)<br>
 </details><!--               🟩🟩🟩 -->
 
