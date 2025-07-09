@@ -101,6 +101,20 @@
 &emsp;&ensp;&hairsp;[3.8.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Troubleshooting](03.08-preset-projects#386troubleshooting)<br>
 </details><!--               🟩🟩🟩 -->
 
+<!-- APPENDICES -->
+<hr><!-- SEPARATOR -->
+<details><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
+<summary><a><!-- APP TOP LEVEL -->Appendices</a>
+</summary>
+<br><!-- BLANK LINE BELOW -->
+
+<details><!-- [APP A   ]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="A-0000/App-A-white-paper">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->White Paper </a>
+</summary><!-- BLANK LINE BELOW -->
+
+</details><!--               🟨🟨🟨 -->
+</details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
+
 <table align="center"><tr><!-- END OF PAGE -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
