@@ -98,13 +98,12 @@
 </details><!--               🟩🟩🟩 -->
 
 <!-- APPENDICES -->
-<hr><!-- SEPARATOR -->
 <details open><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
-<summary><a><!-- APP TOP LEVEL -->Appendices</a>
+<summary>&emsp;&ensp;&nbsp;<a><!-- HEAD -->Appendices</a>
 </summary>
 <br><!-- BLANK LINE BELOW -->
 
-<a href="./App-A-white-paper">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->White Paper </a>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="./App-A-white-paper">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->White Paper </a>
 
 </details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
 
