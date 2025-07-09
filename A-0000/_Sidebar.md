@@ -102,7 +102,7 @@
 <summary>&emsp;&ensp;&nbsp;<a><!-- HEAD -->Appendices</a>
 </summary>
 
-&emsp;&emsp;&ensp;&nbsp;<a href="./App-A-white-paper">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->White Paper </a>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="./App-A-white-paper">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->White Paper </a>
 
 </details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
 
