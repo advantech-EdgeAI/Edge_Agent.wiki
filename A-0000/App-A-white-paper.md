@@ -1,3 +1,5 @@
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
+
 # A<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Advancing Edge-Agent with Multimodal & RAG Technologies
 
 <p align="center"><a href="https://github.com/advantech-EdgeAI/edge_agent/wiki/A-0000/04-data/App-A-white-paper.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_White_Paper-1F883D"></a></p>
