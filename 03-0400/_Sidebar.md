@@ -107,11 +107,8 @@
 </summary>
 <br><!-- BLANK LINE BELOW -->
 
-<details><!-- [APP A   ]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
-<summary><a href="A-0000/App-A-white-paper">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->White Paper </a>
-</summary><!-- BLANK LINE BELOW -->
+<a href="./App-A-white-paper">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->White Paper </a>
 
-</details><!--               🟨🟨🟨 -->
 </details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
 
 <table align="center"><tr><!-- END OF PAGE -->
