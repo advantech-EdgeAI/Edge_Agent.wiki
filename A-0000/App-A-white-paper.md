@@ -1,8 +1,8 @@
 <a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
-# A<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Advancing Edge-Agent with Multimodal & RAG Technologies
-
 <p align="center"><a href="https://github.com/advantech-EdgeAI/edge_agent/wiki/A-0000/04-data/App-A-white-paper.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_White_Paper-1F883D"></a></p>
+
+# A<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Advancing Edge-Agent with Multimodal & RAG Technologies
 
 This comprehensive white paper explores groundbreaking advancements in AI technology for edge computing environments. It highlights three core innovations: Video Transformer and Image, Text, Speech Multimodal technology, with a dynamic model switching architecture, and the integration of intuitive interfaces, plus optimized running models. Designed for AI technology users, this document demonstrates how these features revolutionize AI Application deployment, adaptability, and operational efficiency.
 
