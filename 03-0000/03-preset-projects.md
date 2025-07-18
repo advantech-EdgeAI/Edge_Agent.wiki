@@ -68,7 +68,7 @@ Loading and running the preset projects in the Edge Agent is straightforward. Th
 1. **Ensure prerequisites are met**:
     - The Edge Agent is installed and running on your Jetson device.
     - You can access the Edge Agent UI via your web browser at `https://IP_ADDRESS:8050`.
-    - Essential data like demo videos and images required by the presets have been downloaded and placed in the correct directories (e.g., `/ssd/jetson-containers/data/videos/demo/`, `/ssd/jetson-containers/data/images/`, `/ssd/jetson-containers/data/datasets/`). 
+    - Essential data like demo videos and images required by the presets have been downloaded and placed in the correct directories (e.g., `/ssd/jetson-containers/data/videos/`, `/ssd/jetson-containers/data/images/`, `/ssd/jetson-containers/data/datasets/`). 
     
     
 > [!NOTE]<!-- NOTE ALERT -->
