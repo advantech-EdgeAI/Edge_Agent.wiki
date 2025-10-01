@@ -3,18 +3,18 @@
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
                 <a class="hlink" href="03.05-preset-projects">
-                <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/355625/arrow-left-solid.svg" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
                 <a class="hlink" href="02-functional-node-descriptions">
-                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/355628/arrow-up-solid.svg" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
                 <a class="hlink" href="home">
-                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/355660/home-1-solid.svg" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <img height="30px" src="https://psop.uk/wi-b" alt="Next chapter" title="Next chapter"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
                 <a class="hlink" href="03.07-preset-projects">
-                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
+                <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details ><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
