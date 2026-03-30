@@ -2,7 +2,7 @@
 
 # 1<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Guide to User Interface
 
-The Advantech Edge Agent user interface is a web-based graphical environment designed for interactively building and managing AI pipelines. It is accessible by navigating to https://IP_ADDRESS:8050 in a web browser (Chrome/Chromium is recommended).
+The Advantech Edge Agent user interface is a web-based environment for building and managing AI pipelines. You can access it by opening https://IP_ADDRESS:8050 in a web browser like Chrome.
 
 ## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Main Layout
 
@@ -16,52 +16,34 @@ The Advantech Edge Agent user interface is a web-based graphical environment des
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-1. **Node Editor**: This is the central canvas where users visually construct their AI pipelines by adding, connecting, and configuring nodes.
-2. **Node Editor Toolbar**: This toolbar contains categories for adding various functional nodes (LLM, Speech, Video, Database, Tools, Custom_func) to the pipeline.
-3. **Agent Menu Button**: This dropdown provides project management options:
-    - "New": Starts a new project, prompting to save or discard the current one.
-    - "Save": Serializes the current pipeline to JSON. Presets are stored in `jetson-containers/data/nano_llm/presets`.
-    - "Load": Loads saved pipelines or subgraphs.
-    - "Insert": Inserts saved subgraphs into the current pipeline.
-    - "Clear-Pipeline": Clears the current pipeline from the editor, aiding in memory management.
-4. **Audio Settings Button**: Place for users to specify input device (mircophone) and output device (speaker).
-5. **Microphone/Speaker Icon**: Controls audio input/output (mute/unmute).
-6. **System Resource Monitoring**: Shows real-time CPU and GPU usage percentages and memory information, helping users monitor performance as models are added or removed.
-7. **Terminal Panel**: This panel can display log messages or text-based outputs from the pipeline.
-
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+1. **Node Editor**: This is the main workspace. Here, you can visually build AI pipelines by adding, connecting, and setting up nodes.
+2. **Toolbar**: This menu contains different categories (like LLM, Speech, Video, Database, Tools, and Custom Functions) to add nodes to your pipeline.
+3. **Agent Menu**: This menu provides options to manage your project:
+    - New: Starts a new project. It will ask if you want to save or discard your current work.
+    - Save: Saves your current pipeline as a JSON file.
+    - Load: Opens previously saved pipelines or node groups.
+    - Insert: Adds a saved node group into your current pipeline.
+    - Clear Pipeline: Removes everything from the editor. This helps free up system memory.
+4. **Audio Settings**: Allows you to select your input microphone and output speaker.
+5. **Microphone and Speaker Icon**: Used to mute or unmute your audio.
+6. **System Resource Monitor**: Shows real-time CPU usage, GPU usage, and memory status. This helps you track performance when adding or removing models.
+7. **Terminal Panel**: Displays system logs and text outputs from your pipeline.
 
 ## 1.2<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Interacting with Nodes
 
-- **Adding Nodes**:
-    - Users can add elements to the pipeline using the menus in the Node Editor's toolbar.
-    - Alternatively, right-clicking inside the Node Editor opens a context menu, and adding elements this way places them directly at the cursor's position. 
-- **Removing Nodes**: To remove a component, users can right-click on it and then click the small 'X' button that appears in the top-right corner of the node.
-- **Connecting Nodes**: Nodes are connected by drawing links between their input and output interfaces, visually representing the data flow in the pipeline. 
-- **Disconnecting Nodes**: To disconnect components, users select the link, then right-click to make the 'X' button appear, which can then be clicked to remove the connection. 
-- **Node Settings & Grids**:
-    - Clicking a node in the graph can open its associated "grid widget" if available (e.g., for NanoDB_Fashion to show search results or for a VLM to display chat interaction). 
-    - Clicking the node again typically opens its settings dialog, where parameters for that specific node can be configured.
-
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+- **Adding Nodes**: You can add nodes from the top toolbar. You can also right-click anywhere in the editor to open a menu and place a node exactly where you clicked.
+- **Removing Nodes**: Right-click on a node, then click the small X button that appears in the top-right corner.
+- **Connecting Nodes**: Draw a line between the input of one node and the output of another. This shows how data moves through the pipeline.
+- **Disconnecting Nodes**: Click the connection line, right-click to show the X button, and click it to remove the line.
+- **Node Settings**: Based on different node's behaviors, double clicks a node to open its display panel or open its settings menu.
 
 ## 1.3<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Pipeline and Project Management
 
-- **Saving Pipelines**: The "Save" button under the "Agent" menu allows users to serialize the current pipeline configuration into a JSON file.  These saved presets are stored in a mounted directory on the host system (`jetson-containers/data/nano_llm/presets`). 
-- **Loading Pipelines**: Pre-built pipelines or subgraphs (e.g., for ASR, TTS) can be loaded through the "Agent" menu, by right-clicking in the node editor, or by using the `--load` command-line flag when starting the Edge Agent. 
-- **Creating a New Project**:
-    - Users can select "New" from the "Agent" menu. 
-    - A dialog will prompt whether to save the current pipeline (with "Save as" or "Discard" options) before starting a new one. 
-- **Memory Management and Reloading**:
-    - Models remain cached in memory even after being removed from the Node Editor. 
-    - To free up memory, users can use the "New" option from the "Agent" menu  or the "Clear-Pipeline" option.- Alternatively, navigating to `https://IP_ADDRESS:8050/reload` in the browser, waiting for about 15 seconds, and then logging back in will return the memory to its initial state. 
-- **Crash Recovery**: If the Edge Agent program crashes, it is designed to automatically load the latest pipeline that was created, which is recorded in the `edge_agent/logs` folder.
-
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
-<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+- **Saving Pipelines**: Use the Save option in the Agent menu to store your pipeline as a JSON file.
+- **Loading Pipelines**: You can load a pipeline from the Agent menu, from the right-click menu in the editor, or by typing `--load` when starting the software.
+- **Creating a New Project**: Select New in the Agent menu. The system will ask you to save or discard your current pipeline first.
+- **Managing Memory**:
+    - Models stay in the system memory even after you remove them from the editor. 
+    - To free up memory, use the New or Clear Pipeline options.
+    - You can also go to https://IP_ADDRESS:8050/reload in your browser. Wait about 15 seconds, then refresh the page to reset the memory. 
+- **Crash Recovery**: If the system closes unexpectedly, it will automatically load your most recent pipeline the next time you start it.
