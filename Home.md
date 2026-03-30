@@ -4,19 +4,26 @@
 
 # <!--       🟥H1🟥-->Advantech Edge Agent
 
-Advantech Edge Agent, an interactive environment designed for the rapid development, experimentation, and deployment of automation agents, personal assistants, and edge AI systems. Its core purpose is to simplify the creation of complex, multimodal AI applications for edge computing.
+Advantech Edge Agent is an easy-to-use tool for building edge AI applications. You can use it to quickly create smart assistants and automation systems. It is based on NVIDIA NanoLLM and Agent Studio.
 
-Key takeaways:
+The software combines several AI features in one place:
 
-1.  **Foundation:** Advantech Edge Agent is built directly upon NVIDIA's Agent Studio (from the NanoLLM library) and the broader NanoLLM library.
-2.  **Inherited Capabilities:** This NVIDIA foundation provides features like support for multimodal Large Language Models (LLMs), speech and vision transformers, integrated vector databases for Retrieval Augmented Generation (RAG), and a visual node-based development interface.
-3.  **Key Edge-Specific Features:** It's highly optimized for NVIDIA Jetson devices, supports real-time sensor integration, offers an extensible toolset (for LLM operations, speech, audio/video, databases), and allows for custom function extensibility.
-4.  **Strategic Advantage by Advantech:** By leveraging NVIDIA's mature platform, we can concentrate on solution integration, hardware optimization (e.g., for ours MIC-733A0), and helping develop domain-specific applications. This accelerates our time-to-market with partners and provides a robust foundation that benefits from NVIDIA's ongoing AI advancements.
-5.  **Applications:** It enables diverse applications such as industrial monitoring, safety compliance, and intelligent automation solutions, with examples like door detection and factory clothing analysis.
+- Large Language Models (LLMs)
+- Voice and image recognition
+- Data storage for AI memory
+- Connections to live cameras and sensors
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+It runs directly on the Advantech MIC-733. Because it processes data locally, it provides fast results without delay.
+
+**System Requirements**
+
+To install and run Edge Agent, your system must have the following:
+
+- **Hardware**: MIC-733-AO6A1 (64GB)
+- **Operating System**: NVIDIA JetPack 6.0 GA (only this version is tested)
+- **Storage**: 512GB NVMe SSD (recommended)
+- **Camera**: Standard USB web camera, such as Logitech C270
+- **Network**: Internet connection is needed during installation
 
 # <!--       🟥H1🟥-->What does this guide cover?
 
@@ -46,15 +53,6 @@ This guide details the usage of Edge Agent and provides preset projects ideal fo
 <!-- END OF MAIN LIST --> </ol></td></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
-
 # <!--       🟥H1🟥-->A note by the team
 
 Edge Agent is being actively developed by the Advantech engineering team. You can always find the most up-to-date information on the project's Wiki. For questions or to track issues, we highly recommend creating an issue on this repository's Issues page using your GitHub account. We will respond to your submission as soon as possible after we receive it.
-
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
-<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼 
