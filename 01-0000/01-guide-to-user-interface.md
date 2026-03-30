@@ -47,3 +47,5 @@ The Advantech Edge Agent user interface is a web-based environment for building 
     - To free up memory, use the New or Clear Pipeline options.
     - You can also go to https://IP_ADDRESS:8050/reload in your browser. Wait about 15 seconds, then refresh the page to reset the memory. 
 - **Crash Recovery**: If the system closes unexpectedly, it will automatically load your most recent pipeline the next time you start it.
+
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

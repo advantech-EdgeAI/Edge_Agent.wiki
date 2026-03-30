@@ -61,3 +61,5 @@ You can create your own custom nodes using Python to add new features to your pi
   1. To make a custom plugin, write a Python file and place it in the `custom_func` folder.
   2. Your code must inherit from the standard `Plugin` class. 
   3. The system includes an example called `RecDetRes`. This example takes complex JSON detection results and converts them into a simple text string.
+
+  <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
