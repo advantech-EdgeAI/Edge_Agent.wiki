@@ -56,12 +56,7 @@
 &emsp;&ensp;&hairsp;[3.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Overview of Preset Project Features](03-preset-projects#31overview-of-preset-project-features)<br>
 &emsp;&ensp;&hairsp;[3.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How to Run Preset Projects](03-preset-projects#32how-to-run-preset-projects)<br>
 &emsp;&ensp;&hairsp;[3.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Factory Outfit Detection](03.03-preset-projects#33factory-outfit-detection)<br>
-&emsp;&ensp;&hairsp;[3.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Prerequisites](03.03-preset-projects#331prerequisites)<br>
-&emsp;&ensp;&hairsp;[3.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.03-preset-projects#332pipeline-overview)<br>
-&emsp;&ensp;&hairsp;[3.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Key Node Configurations](03.03-preset-projects#333key-node-configurations)<br>
-&emsp;&ensp;&hairsp;[3.3.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Step-by-Step Running Instructions](03.03-preset-projects#334step-by-step-running-instructions)<br>
-&emsp;&ensp;&hairsp;[3.3.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Expected Behavior & Output](03.03-preset-projects#335expected-behavior--output)<br>
-&emsp;&ensp;&hairsp;[3.3.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Troubleshooting](03.03-preset-projects#336troubleshooting)<br>
+
 &emsp;&ensp;&hairsp;[3.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Smoke and Fire Detection](03.04-preset-projects#34smoke-and-fire-detection)<br>
 &emsp;&ensp;&hairsp;[3.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Prerequisites](03.04-preset-projects#341prerequisites)<br>
 &emsp;&ensp;&hairsp;[3.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Pipeline Overview](03.04-preset-projects#342pipeline-overview)<br>
