@@ -1,6 +1,6 @@
 <a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
-<p align="center"><a href="https://github.com/advantech-EdgeAI/edge_agent/wiki/edge_agent_wiki.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_Wiki-1F883D"></a></p>
+<!-- p align="center"><a href="https://github.com/advantech-EdgeAI/edge_agent/wiki/edge_agent_wiki.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_Wiki-1F883D"></a></p -->
 
 # <!--       🟥H1🟥-->Advantech Edge Agent
 
