@@ -61,8 +61,8 @@
 &emsp;&ensp;&hairsp;[3.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Smoke and Fire Detection](03.04-preset-projects#34smoke-and-fire-detection)<br>
 &emsp;&ensp;&hairsp;[3.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Clearance Space Detection](03.05-preset-projects#35clearance-space-detection)<br>
 &emsp;&ensp;&hairsp;[3.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Opened Door Detection](03.06-preset-projects#36opened-door-detection)<br>
-[3.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Adaptive Door Status Detection](03.07-preset-projects#37adaptive-door-status-detection)<br>
-[3.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;OpenWord FineTune](03.08-preset-projects#38openword-finetune)<br>
+&emsp;&ensp;&hairsp;[3.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Adaptive Door Status Detection](03.07-preset-projects#37adaptive-door-status-detection)<br>
+&emsp;&ensp;&hairsp;[3.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;OpenWord FineTune](03.08-preset-projects#38openword-finetune)<br>
 </details><!--               🟩🟩🟩 -->
 
 <!-- APPENDICES -->
