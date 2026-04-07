@@ -39,7 +39,7 @@ Advantech Edge Agent is built on NVIDIA's Agent Studio. These nodes handle basic
 - **NanoDB_Fashion**: A memory database that stores images and text. It helps the AI search for similar images or remember past information.
 
 > [!NOTE]<!-- NOTE ALERT -->
-> For more information on the core functionalities and the general Agent Studio environment, see the official documentation at https://www.jetson-ai-lab.com/archive/agent_studio.html.
+> For more information of the core functionalities and the general Agent Studio environment, see the official documentation at https://www.jetson-ai-lab.com/archive/agent_studio.html.
 
 ## 2.2<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Specific Nodes and Enhancements
 
