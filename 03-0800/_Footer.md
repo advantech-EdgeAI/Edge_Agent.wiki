@@ -11,7 +11,8 @@
         <td align="center"><!-- NEXT CHAPTER -->
                 <img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></a></td>
+                <a class="hlink" href="03.09-preset-projects">
+                <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!--- COLOPHON -->

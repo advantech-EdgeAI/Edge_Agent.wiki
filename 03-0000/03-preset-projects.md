@@ -54,6 +54,42 @@ The table below explains the key features of each preset project.
       <td>Improve the object detector's accuracy.</td>
       <td>Trains the AI model using your own labeled images.</td>
     </tr>
+    <tr>
+      <td><strong>Camera Agent with Tool Calling</strong></td>
+      <td>vLLM (Qwen3.8-27B-NVFP4) & Tools_Hub</td>
+      <td>Answer questions about what the camera sees and track objects.</td>
+      <td>The agent reads live camera frames when needed, tracks objects by name or by a box it draws, and asks before risky actions.</td>
+    </tr>
+    <tr>
+      <td><strong>Voice Agent with Wake Word</strong></td>
+      <td>vLLM (Qwen3.8-27B-NVFP4), Whisper & Kokoro TTS</td>
+      <td>Talk to the camera agent.</td>
+      <td>Wake word, speech recognition and short spoken answers in Chinese and English.</td>
+    </tr>
+    <tr>
+      <td><strong>Event Log</strong></td>
+      <td>vLLM (Qwen3-VL-8B)</td>
+      <td>Keep a record of every alert.</td>
+      <td>Saves a video clip of each event and writes a summary with steps and outcome.</td>
+    </tr>
+    <tr>
+      <td><strong>PCB Inspection Scene Description</strong></td>
+      <td>vLLM (Qwen3-VL-8B)</td>
+      <td>Describe what happens on a production line.</td>
+      <td>Looks at a short clip instead of one picture and writes the description on the video.</td>
+    </tr>
+    <tr>
+      <td><strong>Auto-Labeling</strong></td>
+      <td>YOLO-World or vLLM (Qwen3-VL-8B)</td>
+      <td>Label images and build a dataset.</td>
+      <td>Labels uploaded images or a live camera and exports a COCO, YOLO or VOC dataset for download.</td>
+    </tr>
+    <tr>
+      <td><strong>Cosmos3 Video Generation</strong></td>
+      <td>Cosmos3-Nano</td>
+      <td>Generate pictures and short videos.</td>
+      <td>Text to picture, or animates an uploaded picture into a short video.</td>
+    </tr>
   </tbody>
 </table>
 

@@ -2,7 +2,7 @@
 
 # 2<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Functional Node Descriptions
 
-Edge Agent includes various functional nodes that you can connect to build AI systems. These nodes are designed to run smoothly on the Advantech MIC-733ao.
+Edge Agent includes various functional nodes that you can connect to build AI systems. These nodes are designed to run smoothly on Advantech Jetson AGX Thor and AGX Orin systems.
 
 ## 2.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Nodes from Agent Studio
 
@@ -43,7 +43,7 @@ Advantech Edge Agent is built on NVIDIA's Agent Studio. These nodes handle basic
 
 ## 2.2<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Specific Nodes and Enhancements
 
-These nodes are specific additions developed by Advantech. They focus on object detection, system alerts, and data sharing.
+These nodes are specific additions developed by Advantech. They focus on object detection, system alerts, data sharing, agents, event records, voice and datasets.
 
 ### 2.2.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Tools Nodes
 
@@ -54,7 +54,98 @@ These nodes are specific additions developed by Advantech. They focus on object 
 - **Save_Pics**: Automatically saves images when alert keywords appear frequently. You can choose how many images to save. 
 - **MQTT_Publisher**: Packages data (like detection results) into JSON format and sends it to an MQTT server. This lets other devices receive real-time updates.
 
-### 2.2.2<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Custom_func Nodes
+### 2.2.2<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Agent Nodes
+
+The agent nodes (the "harness") turn a vision-language model into an agent. The model does not only answer: it decides when it needs a tool, for example to look at a camera or to start tracking an object. The harness runs the tool and gives the result back, until the model has an answer.
+
+#### How it works
+
+```mermaid
+flowchart LR
+    Q["UserPrompt / WakeWord"] --> A["AgentLoop"]
+    A -- "output 5: the conversation" --> V["vLLM"]
+    V -- "answer or tool calls" --> A
+    A -- "output 4: tools" --> T["Tools_Hub"]
+    A -- "output 4" --> K["Skills_Hub"]
+    A -- "output 4" --> S["SafetyReview"]
+    C["VideoSource"] --> F["FrameCache"]
+    F --> T
+    A -- "output 2: final answer" --> O["TextStream / KokoroTTS"]
+```
+
+1. `UserPrompt` (or `WakeWord`) sends a question to `AgentLoop`.
+2. `AgentLoop` sends the conversation and the list of available tools to `vLLM`.
+3. If the model calls a tool, `AgentLoop` checks it with `SafetyReview`, runs it in `Tools_Hub` or `Skills_Hub`, and adds the result (text or an image) to the conversation.
+4. Steps 2 and 3 repeat until the model gives a final answer, which leaves `AgentLoop` on output 2.
+
+`AgentLoop` outputs:
+
+| Output | Content | Typical use |
+|---|---|---|
+| 2 | the final answer | `TextStream`, `KokoroTTS` |
+| 3 | the chat history | logging |
+| 4 | the tool providers | `Tools_Hub`, `Skills_Hub`, `SafetyReview` |
+| 5 | the model backend | `vLLM` |
+| 6 | the live timeline (thinking, tool calls, tool images) | the chat panel and the display page |
+
+#### The nodes
+
+- **AgentLoop**: Runs the conversation loop and shows it in its chat panel: the answers, a one-line card for each tool call, and a status bar. Type `/reset` in `UserPrompt` to start a new conversation. Main settings:
+  - **System Prompt**: Your instructions to the model. The camera list and the tool rules are added automatically from the nodes; do not type camera names here.
+  - **Thinking**: `auto`, `on` or `off`. The camera presets use `off` for faster answers.
+  - **Max Output Tokens**: The longest answer per model call.
+  - **Max Rounds**: A safety limit on model calls per question.
+  - **Keep Images**: How many of the newest tool images stay in the conversation (default `2`). Older images are dropped, so answers do not slow down as the conversation grows.
+  - **Compact At / Compact To**: When the conversation fills `85%` of the context, older parts are summarized down to `60%`, so a long conversation keeps going.
+- **vLLM**: Runs the model with vLLM on the Jetson. A model must be in the Edge Agent model registry to load; the shipped presets use `nvidia/Qwen3.8-27B-NVFP4` for agents. The first load compiles the model and keeps the result in `data/vllm_cache`, so later loads are faster. Memory settings made for Jetson AGX Thor are scaled automatically on AGX Orin.
+- **Tools_Hub**: The tool box. Each group of tools can be switched on or off in its dialog (double-click the node):
+  - Camera: `list_camera_sources`, `read_camera_frame`.
+  - Object tracking: `start_tracking`, `track_object_in_frame`, `stop_tracking`, `get_tracked_objects`; tick **Show the object tracking panel** to show the panel.
+  - Files and commands: `read_file`, `write_file`, `edit_file`, `run_command` (writing, editing and running a command ask for confirmation).
+- **FrameCache**: Keeps the latest frame of one camera for the camera tools. Connect `VideoSource` → `FrameCache`. Its **Description** tells the model what the camera is (for example "USB camera above the desk"), not what it sees today.
+- **Skills_Hub**: A library of skills, each a `SKILL.md` file with instructions for a longer task. The model sees a short list of skills and loads one with `load_skill` when it needs it.
+- **SafetyReview**: Each tool declares a risk level. A risky call waits in the chat panel for **Confirm**, **Deny** or **Allow for this conversation**, and the model cannot approve its own calls.
+
+#### Building your own agent
+
+The easiest start is the preset `Harness-Chat-Vision-USB_Qwen3.8-27B-NVFP4` ([3.9](03.09-preset-projects)). To build one from scratch:
+
+1. Add `VideoSource` → `FrameCache` for each camera (and `VideoOutput` to watch it). Give each `FrameCache` a name and a description.
+2. Add `UserPrompt` → `AgentLoop`.
+3. Connect `AgentLoop` output 4 to `Tools_Hub`, `Skills_Hub` and `SafetyReview`, and output 5 to `vLLM`.
+4. Connect `AgentLoop` output 2 to `TextStream` (or `KokoroTTS` for spoken answers).
+5. Write your instructions in the `AgentLoop` system prompt, and switch on only the tools the agent needs in `Tools_Hub`.
+
+### 2.2.3<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Event Nodes
+
+These nodes keep a record of alerts. Wiring: `VideoSource` → `EventRecorder`; the alert node → `EventRecorder`; `EventRecorder` → `EventSummarizer` → `EventLog`, and `EventSummarizer` → `vLLM`.
+
+- **EventRecorder**: Saves a video clip and a thumbnail of each alert, including a few seconds before it started.
+- **EventSummarizer**: Sends frames of the clip to a vision-language model and receives a summary, the steps and the outcome.
+- **EventLog**: Shows the latest events as cards; click one to play its clip.
+
+### 2.2.4<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Voice Nodes
+
+- **WakeWord**: Passes a sentence to the agent only after the wake word, and lets you follow up for a few seconds without it. It filters the echo of the spoken answers.
+- **WakeWordFeedback**: Tells `WakeWord` what is being said and played, so the follow-up window and the echo filter work.
+- **KokoroTTS**: Converts text into natural Chinese and English speech.
+
+### 2.2.5<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Dataset and Generation Nodes
+
+- **AutoLabeler**: Labels images with YOLO-World from a list of class names.
+- **DatasetLoader**: Uploads a folder of images from your browser and sends them one by one.
+- **PromptBuilder** and **VLMLabelParser**: Ask a vision-language model for boxes and read the boxes from its answer.
+- **DatasetCollector**: Collects labeled images and exports them as a COCO, YOLO or VOC dataset for download.
+- **Cosmos3Generator**: Generates pictures and short videos with NVIDIA Cosmos3-Nano.
+- **Image_Input**: Uploads a picture from your browser, for example as the first frame of a generated video.
+
+### 2.2.6<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Performance Monitoring
+
+- **PerformanceMonitor**: A dashboard for edge inference, in the Plugins menu. It works with any preset and needs no wires; it is not part of the agent nodes. The compact tab shows the model, the last response time and speed, GPU load and power. The detail tab shows, per question, the time to first token, the decode and prefill speed and the tool calls, plus 10-minute GPU, power and memory charts.
+  - What it shows depends on the preset: GPU load, power and memory for every preset; Whisper and Kokoro times for the voice presets; the per-question figures for the agent presets (`Harness-Chat-Vision-*`).
+  - The same figures are collected without the node at `https://IP_ADDRESS:8050/api/metrics?turns=20&history=0`.
+
+### 2.2.7<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Custom_func Nodes
 
 You can create your own custom nodes using Python to add new features to your pipeline.
 

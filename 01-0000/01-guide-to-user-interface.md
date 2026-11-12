@@ -2,7 +2,7 @@
 
 # 1<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Guide to User Interface
 
-The Advantech Edge Agent user interface is a web-based environment for building and managing AI pipelines. You can access it by opening https://IP_ADDRESS:8050 in a web browser like Chrome.
+The Advantech Edge Agent user interface is a web-based environment for building and managing AI pipelines. You can access it by opening https://IP_ADDRESS:8050 in a web browser like Chrome or Edge (the page uses a self-signed certificate: accept the warning the first time). The interface is in English.
 
 ## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Main Layout
 
@@ -17,17 +17,20 @@ The Advantech Edge Agent user interface is a web-based environment for building 
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 1. **Node Editor**: This is the main workspace. Here, you can visually build AI pipelines by adding, connecting, and setting up nodes.
-2. **Toolbar**: This menu contains different categories (like LLM, Speech, Video, Database, Tools, and Custom Functions) to add nodes to your pipeline.
-3. **Agent Menu**: This menu provides options to manage your project:
+2. **Node Menus**: The categories of nodes you can add: LLM, Speech, Plugins, Events, Audio, Video, Database, Tools, Harness and Custom func.
+3. **Version**: The Edge Agent version that is running.
+4. **Display Mode**: Opens a full-screen demo page of the loaded preset (https://IP_ADDRESS:8050/kiosk?screen=auto) with the camera, the pipeline and a card for each kind of node. Press **L** on that page to switch between Chinese and English.
+5. **Agent Menu**: This menu provides options to manage your project:
     - New: Starts a new project. It will ask if you want to save or discard your current work.
     - Save: Saves your current pipeline as a JSON file.
-    - Load: Opens previously saved pipelines or node groups.
+    - Load: Opens a saved pipeline (preset). Edge Agent restarts and loads it.
     - Insert: Adds a saved node group into your current pipeline.
-    - Clear Pipeline: Removes everything from the editor. This helps free up system memory.
-4. **Audio Settings**: Allows you to select your input microphone and output speaker.
-5. **Microphone and Speaker Icon**: Used to mute or unmute your audio.
-6. **System Resource Monitor**: Shows real-time CPU usage, GPU usage, and memory status. This helps you track performance when adding or removing models.
-7. **Terminal Panel**: Displays system logs and text outputs from your pipeline.
+    - Clear-Pipeline: Restarts Edge Agent with an empty pipeline. This frees the memory used by the models.
+6. **Audio Settings**: Allows you to select your input microphone and output speaker.
+7. **Video Settings**: Allows you to select the camera that the browser sends to the pipeline (for nodes such as WebVideoIn).
+8. **Microphone, Camera and Speaker Buttons**: Turn the browser microphone, the browser camera and the speakers on or off.
+9. **System Resource Monitor**: Shows real-time CPU usage, GPU usage, and memory status. This helps you track performance when adding or removing models.
+10. **Terminal Panel**: Displays system logs and text outputs from your pipeline.
 
 ## 1.2<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Interacting with Nodes
 
@@ -36,16 +39,16 @@ The Advantech Edge Agent user interface is a web-based environment for building 
 - **Connecting Nodes**: Draw a line between the input of one node and the output of another. This shows how data moves through the pipeline.
 - **Disconnecting Nodes**: Click the connection line, right-click to show the X button, and click it to remove the line.
 - **Node Settings**: Based on different node's behaviors, double clicks a node to open its display panel or open its settings menu.
+- **Node Status**: Each node shows a short status under its name, such as the resolution and frames per second of a camera. A long line ends with … ; hover over it to read the whole text. Nodes developed by Advantech carry an **Advantech** label.
+- **Adding a Camera**: When you add a `VideoSource` node, its Input list shows the USB cameras that are connected now.
 
 ## 1.3<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Pipeline and Project Management
 
 - **Saving Pipelines**: Use the Save option in the Agent menu to store your pipeline as a JSON file.
-- **Loading Pipelines**: You can load a pipeline from the Agent menu, from the right-click menu in the editor, or by typing `--load` when starting the software.
+- **Loading Pipelines**: Use Load in the Agent menu. Loading restarts Edge Agent, so the previous pipeline's models are released first. To load a preset when Edge Agent starts, run `EDGE_AGENT_LOAD=<preset name> bash start.sh`.
 - **Creating a New Project**: Select New in the Agent menu. The system will ask you to save or discard your current pipeline first.
-- **Managing Memory**:
-    - Models stay in the system memory even after you remove them from the editor. 
-    - To free up memory, use the New or Clear Pipeline options.
-    - You can also go to https://IP_ADDRESS:8050/reload in your browser. Wait about 15 seconds, then refresh the page to reset the memory. 
-- **Crash Recovery**: If the system closes unexpectedly, it will automatically load your most recent pipeline the next time you start it.
+- **Managing Memory**: New (discard), Clear-Pipeline and loading another preset all restart Edge Agent, which frees the memory of the models. You can also open https://IP_ADDRESS:8050/reload in your browser, wait about 15 seconds, then refresh the page.
+- **Automatic Recovery**: If Edge Agent stops responding or a node fails, it restarts by itself and loads the last preset again. If that keeps failing, it starts with an empty pipeline and shows the reason.
+- **Working Offline**: Without a HuggingFace token, Edge Agent starts offline and uses only the models already downloaded to the `data` folder.
 
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

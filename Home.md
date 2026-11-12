@@ -13,15 +13,15 @@ The software combines several AI features in one place:
 - Data storage for AI memory
 - Connections to live cameras and sensors
 
-It runs directly on the Advantech MIC-733. Because it processes data locally, it provides fast results without delay.
+It runs directly on Advantech Jetson AGX Thor and AGX Orin systems. Because it processes data locally, it provides fast results without delay.
 
 **System Requirements**
 
 To install and run Edge Agent, your system must have the following:
 
-- **Hardware**: MIC-733-AO6A1 (64GB)
-- **Operating System**: NVIDIA JetPack 6.0 GA (only this version is tested)
-- **Storage**: 512GB NVMe SSD (recommended)
+- **Hardware**: MIC-742-AT / MIC-743-AT (Jetson AGX Thor), or MIC-733AO (Jetson AGX Orin 64GB)
+- **Operating System**: NVIDIA JetPack 7.2 (Thor and Orin)
+- **Storage**: Thor: pre-installed 1TB SSD. Orin: NVMe SSD with at least 256 GB
 - **Camera**: Standard USB web camera, such as Logitech C270
 - **Network**: Internet connection is needed during installation
 
@@ -44,6 +44,12 @@ This guide details the usage of Edge Agent and provides preset projects ideal fo
 <li>&emsp;&emsp;<!-- TEXT -->Opened Door Detection</li>
 <li>&emsp;&emsp;<!-- TEXT -->Adaptive Door Status Detection</li>
 <li>&emsp;&emsp;<!-- TEXT -->OpenWord FineTune</li>
+<li>&emsp;&emsp;<!-- TEXT -->Camera Agent with Tool Calling</li>
+<li>&emsp;&emsp;<!-- TEXT -->Voice Agent with Wake Word</li>
+<li>&emsp;&emsp;<!-- TEXT -->Event Log</li>
+<li>&emsp;&emsp;<!-- TEXT -->PCB Inspection Scene Description</li>
+<li>&emsp;&emsp;<!-- TEXT -->Auto-Labeling</li>
+<li>&emsp;&emsp;<!-- TEXT -->Cosmos3 Video Generation</li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td></td><!-- first cell is empty (spacer) -->
 <!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="4">
