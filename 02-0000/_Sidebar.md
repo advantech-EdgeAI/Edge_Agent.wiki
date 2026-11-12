@@ -69,11 +69,11 @@
 &emsp;&ensp;&hairsp;[3.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Adaptive Door Status Detection](03.07-preset-projects#37adaptive-door-status-detection)<br>
 &emsp;&ensp;&hairsp;[3.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;OpenWord FineTune](03.08-preset-projects#38openword-finetune)<br>
 &emsp;&ensp;&hairsp;[3.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Camera Agent with Tool Calling](03.09-preset-projects#39camera-agent-with-tool-calling)<br>
-&emsp;&ensp;&hairsp;[3.10&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Voice Agent with Wake Word](03.10-preset-projects#310voice-agent-with-wake-word)<br>
-&emsp;&ensp;&hairsp;[3.11&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Event Log](03.11-preset-projects#311event-log)<br>
-&emsp;&ensp;&hairsp;[3.12&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;PCB Inspection Scene Description](03.12-preset-projects#312pcb-inspection-scene-description)<br>
-&emsp;&ensp;&hairsp;[3.13&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Auto-Labeling](03.13-preset-projects#313auto-labeling)<br>
-&emsp;&ensp;&hairsp;[3.14&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Cosmos3 Video Generation](03.14-preset-projects#314cosmos3-video-generation)<br>
+&emsp;&ensp;&hairsp;[3.10&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;Voice Agent with Wake Word](03.10-preset-projects#310voice-agent-with-wake-word)<br>
+&emsp;&ensp;&hairsp;[3.11&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;Event Log](03.11-preset-projects#311event-log)<br>
+&emsp;&ensp;&hairsp;[3.12&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;PCB Inspection Scene Description](03.12-preset-projects#312pcb-inspection-scene-description)<br>
+&emsp;&ensp;&hairsp;[3.13&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;Auto-Labeling](03.13-preset-projects#313auto-labeling)<br>
+&emsp;&ensp;&hairsp;[3.14&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;Cosmos3 Video Generation](03.14-preset-projects#314cosmos3-video-generation)<br>
 </details><!--               🟩🟩🟩 -->
 
 <!-- APPENDICES -->
