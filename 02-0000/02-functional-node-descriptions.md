@@ -116,6 +116,79 @@ The easiest start is the preset `Harness-Chat-Vision-USB_Qwen3.8-27B-NVFP4` ([3.
 4. Connect `AgentLoop` output 2 to `TextStream` (or `KokoroTTS` for spoken answers).
 5. Write your instructions in the `AgentLoop` system prompt, and switch on only the tools the agent needs in `Tools_Hub`.
 
+#### Adding your own tools and skills
+
+| You want the agent to… | Add a | Where |
+|---|---|---|
+| **do** something new: read a sensor, call a service, control a device | **tool** (a Python function) | `nano_llm/plugins/harness/tools/<name>.py` |
+| **use its tools better** for one kind of request: the steps, the order, the usual mistakes | **skill** (a `SKILL.md` file) | `nano_llm/plugins/harness/skills/<name>/SKILL.md` |
+
+A skill adds no ability: it is instructions. If the agent cannot do the job with the tools it has, write a tool. Both templates below are also in `nano_llm/plugins/harness/templates/` (`my_tool.py.example`, `SKILL.md.example`, and a `README.md` with the details).
+
+**Add a tool**
+
+1. Save this file as `nano_llm/plugins/harness/tools/disk_usage.py` (any name that ends in `.py` and does not start with `_`):
+   ```python
+   import os
+   import shutil
+
+   from nano_llm.plugins.harness.tool_contract import ToolError, ToolOutput, register_tool
+
+
+   def get_disk_usage(path: str = "/data"):
+       """Return the used and free space of the disk that holds a folder. Use it when the
+       user asks how much storage is left. It does not list files or folder sizes.
+
+       Args:
+           path: absolute path of any folder on the disk, /data by default.
+       """
+       if not os.path.isdir(path):
+           raise ToolError(f"no such folder: '{path}'.")
+       usage = shutil.disk_usage(path)
+       used, free = usage.used / 1024 ** 3, usage.free / 1024 ** 3
+       return ToolOutput(text=f"{path}: {used:.1f} GB used, {free:.1f} GB free.")
+
+
+   register_tool(get_disk_usage, risk="low", refetchable=True, parallel_safe=True)
+   ```
+2. Load the preset again (**Agent → Load**). The new tool is listed in `Tools_Hub` (double-click it) and is **switched on in every agent preset**: untick it where it should not be used.
+3. Ask, for example, "How much space is left on /data?". The chat panel shows a card for the tool call and its result.
+
+The model chooses a tool only from its function name, its docstring and its arguments, so the docstring says what the tool does, when to use it and what it cannot do, and every argument has a type (`str`, `int`, `float`, `bool`) and a line under `Args:`. Raise `ToolError` for an expected failure: the message goes back to the model and the conversation goes on.
+
+| `register_tool` setting | Meaning |
+|---|---|
+| `risk="low"` / `"high"` | `high` waits for **Confirm** in the chat panel (needs `SafetyReview`): use it for tools that write, delete, move hardware or run commands |
+| `refetchable=True` | an old result may be dropped when a long conversation is compacted |
+| `parallel_safe=True` | it only reads, so it may run at the same time as other tool calls |
+
+A tool call stops after 120 seconds (`AgentLoop` **Tool Timeout**).
+
+**Add a skill**
+
+1. Save this file as `nano_llm/plugins/harness/skills/check_storage/SKILL.md`:
+   ```markdown
+   ---
+   name: check_storage
+   description: The user asks whether the storage is full or how much space is left.
+   ---
+
+   ## Steps
+
+   1. Call `get_disk_usage` for the folder the user asks about (`/data` when they do not say).
+   2. If less than 10 % is free, say so first and suggest deleting old event clips in the Event Log.
+   3. Give the free space in GB, rounded to one decimal.
+
+   ## Common mistakes
+
+   - Do not guess a number: call the tool every time, the free space changes.
+   ```
+2. Load the preset again. The skill is listed in `Skills_Hub`.
+
+Only `name` (the folder name) and `description` are always in the model's prompt; the model reads the rest when it calls `load_skill`, so the description says which requests the skill is for. Other files in the skill folder are listed for the model to read with `read_file`.
+
+Files you add stay when you update Edge Agent with `git pull`.
+
 ### 2.2.3<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Event Nodes
 
 These nodes keep a record of alerts. Wiring: `VideoSource` → `EventRecorder`; the alert node → `EventRecorder`; `EventRecorder` → `EventSummarizer` → `EventLog`, and `EventSummarizer` → `vLLM`.
