@@ -49,6 +49,27 @@ The Advantech Edge Agent user interface is a web-based environment for building 
 - **Creating a New Project**: Select New in the Agent menu. The system will ask you to save or discard your current pipeline first.
 - **Managing Memory**: New (discard), Clear-Pipeline and loading another preset all restart Edge Agent, which frees the memory of the models. You can also open https://IP_ADDRESS:8050/reload in your browser, wait about 15 seconds, then refresh the page.
 - **Automatic Recovery**: If Edge Agent stops responding or a node fails, it restarts by itself and loads the last preset again. If that keeps failing, it starts with an empty pipeline and shows the reason.
-- **Working Offline**: Without a HuggingFace token, Edge Agent starts offline and uses only the models already downloaded to the `data` folder.
+- **Working Offline**: When huggingface.co cannot be reached, Edge Agent starts offline and uses only the models already downloaded to the `data` folder. From Edge Agent 4.2.0, a missing HuggingFace token no longer means offline: public models still download, and only gated models need the token.
+
+
+## 1.4<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">AI Support
+
+*From Edge Agent 4.2.0.* Press **AI Support** in the top bar and describe what the system should do, in Chinese or English. A local model reads the node documentation, builds a **draft** pipeline and checks it. The draft is drawn read-only in the node editor's **Draft (AI Support)** tab; the pipeline that is running is not changed.
+
+<table name="f-01-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-02.png" alt="AI Support sidebar with a draft">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.2 &mdash; AI Support: the draft in the node editor and the sidebar
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+- **Start**: Opening the sidebar loads nothing. **Start** loads AI Support's own model (Qwen3.8-27B-NVFP4, about 2 minutes, roughly 40 GB of memory). It stops when you press **Close AI Support**, or after 15 minutes without use.
+- **Checks**: Check 1 (nodes and settings) and check 2 (connections) run after every change. For check 3, AI Support asks your permission, then runs a copy of the draft in Edge Agent for a few minutes, watches every connection and loads your pipeline again.
+- **Save as preset** writes `presets/<name>.json` (it asks before replacing one); **Run it** saves the draft and loads it.
+- **Loading a preset while AI Support is idle** first asks: Close AI Support and load / Load anyway / Cancel. A second model loading next to AI Support's can take many minutes.
+- When something cannot be done with the existing nodes (for example sending LINE messages), AI Support says so and suggests the closest option.
 
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

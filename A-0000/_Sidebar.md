@@ -30,6 +30,7 @@
 &emsp;&ensp;&hairsp;[1.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Main Layout](01-guide-to-user-interface#11main-layout)<br>
 &emsp;&ensp;&hairsp;[1.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Interacting with Nodes](01-guide-to-user-interface#12interacting-with-nodes)<br>
 &emsp;&ensp;&hairsp;[1.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Pipeline and Project Management](01-guide-to-user-interface#13pipeline-and-project-management)<br>
+&emsp;&ensp;&hairsp;[1.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;AI Support](01-guide-to-user-interface#14ai-support)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details><!-- [SECTION 02]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->

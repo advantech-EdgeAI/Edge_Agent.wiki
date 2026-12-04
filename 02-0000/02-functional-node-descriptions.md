@@ -90,14 +90,16 @@ flowchart LR
 
 #### The nodes
 
-- **AgentLoop**: Runs the conversation loop and shows it in its chat panel: the answers, a one-line card for each tool call, and a status bar. Type `/reset` in `UserPrompt` to start a new conversation. Main settings:
+- **AgentLoop**: Runs the conversation loop and shows it in its chat panel: the answers, a one-line card for each tool call, and a status bar. From 4.2.0, each card has an expandable **Result** with the tool's whole output, and the status bar shows the round (**Round N**) and keeps counting after a page reload. Type `/reset` (or `/clear`) in `UserPrompt` to start a new conversation. Main settings:
   - **System Prompt**: Your instructions to the model. The camera list and the tool rules are added automatically from the nodes; do not type camera names here.
   - **Thinking**: `auto`, `on` or `off`. The camera presets use `off` for faster answers.
   - **Max Output Tokens**: The longest answer per model call.
   - **Max Rounds**: A safety limit on model calls per question.
   - **Keep Images**: How many of the newest tool images stay in the conversation (default `2`). Older images are dropped, so answers do not slow down as the conversation grows.
   - **Compact At / Compact To**: When the conversation fills `85%` of the context, older parts are summarized down to `60%`, so a long conversation keeps going.
-- **vLLM**: Runs the model with vLLM on the Jetson. A model must be in the Edge Agent model registry to load; the shipped presets use `nvidia/Qwen3.8-27B-NVFP4` for agents. The first load compiles the model and keeps the result in `data/vllm_cache`, so later loads are faster. Memory settings made for Jetson AGX Thor are scaled automatically on AGX Orin.
+  - **Save Conversation** (from 4.2.0, off by default): On keeps the conversation when Edge Agent restarts or the same preset is loaded again. Images are not kept, and confirmations are asked again. `/reset` deletes it.
+  - Long tool results (from 4.2.0): the model gets the beginning and the end with a note of what was left out; the whole result is kept, and the model can read the rest with `read_tool_output`, a tool that appears only after a result was shortened.
+- **vLLM**: Runs the model with vLLM on the Jetson. The **Model** list holds the models tested with Edge Agent; the shipped presets use `nvidia/Qwen3.8-27B-NVFP4` for agents. From 4.2.0 you can add other HuggingFace models: choose **+ Add a HuggingFace model…** at the bottom of the list (its search box only searches the list), enter the name as `org/name` (for example `Qwen/Qwen3-VL-4B-Instruct`), press **Add**, then **Okay**; the model downloads the first time the node starts. In the node's settings, **Verify this model** asks it five short questions (English, Chinese, an image, a tool call, thinking), and **My models** lists the models you added with **Delete** (files of a model still in use are deleted once no node uses it). The first load compiles the model and keeps the result in `data/vllm_cache`, so later loads are faster. Memory settings made for Jetson AGX Thor are scaled automatically on AGX Orin.
 - **Tools_Hub**: The tool box. Each group of tools can be switched on or off in its dialog (double-click the node):
   - Camera: `list_camera_sources`, `read_camera_frame`.
   - Object tracking: `start_tracking`, `track_object_in_frame`, `stop_tracking`, `get_tracked_objects`; tick **Show the object tracking panel** to show the panel.
