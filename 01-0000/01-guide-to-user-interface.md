@@ -38,7 +38,7 @@ The Advantech Edge Agent user interface is a web-based environment for building 
 - **Removing Nodes**: Right-click on a node, then click the small X button that appears in the top-right corner.
 - **Connecting Nodes**: Draw a line between the input of one node and the output of another. This shows how data moves through the pipeline.
 - **Disconnecting Nodes**: Click the connection line, right-click to show the X button, and click it to remove the line.
-- **Node Settings**: Based on different node's behaviors, double clicks a node to open its display panel or open its settings menu.
+- **Node Settings**: Based on different node's behaviors, double clicks a node to open its display panel or open its settings menu. Changing a setting while a preset runs sends only the fields you changed, and the node applies it once it finishes its current input (from 4.2.0).
 - **Node Status**: Each node shows a short status under its name, such as the resolution and frames per second of a camera. A long line ends with … ; hover over it to read the whole text. Nodes developed by Advantech carry an **Advantech** label.
 - **Adding a Camera**: When you add a `VideoSource` node, its Input list shows the USB cameras that are connected now. A camera with several sensors, such as an Intel RealSense, has one video device per sensor (depth, infrared, colour); Edge Agent switches to the colour one of the same camera and shows a notice (from 4.1.1).
 
