@@ -50,6 +50,7 @@ This guide details the usage of Edge Agent and provides preset projects ideal fo
 <li>&emsp;&emsp;<!-- TEXT -->PCB Inspection Scene Description</li>
 <li>&emsp;&emsp;<!-- TEXT -->Auto-Labeling</li>
 <li>&emsp;&emsp;<!-- TEXT -->Cosmos3 Video Generation</li>
+<li>&emsp;&emsp;<!-- TEXT -->vLLM FineTune</li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td></td><!-- first cell is empty (spacer) -->
 <!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="4">

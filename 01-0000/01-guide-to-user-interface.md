@@ -38,7 +38,7 @@ The Advantech Edge Agent user interface is a web-based environment for building 
 - **Removing Nodes**: Right-click on a node, then click the small X button that appears in the top-right corner.
 - **Connecting Nodes**: Draw a line between the input of one node and the output of another. This shows how data moves through the pipeline.
 - **Disconnecting Nodes**: Click the connection line, right-click to show the X button, and click it to remove the line.
-- **Node Settings**: Based on different node's behaviors, double clicks a node to open its display panel or open its settings menu. Changing a setting while a preset runs sends only the fields you changed, and the node applies it once it finishes its current input (from 4.2.0).
+- **Node Settings**: Based on different node's behaviors, double clicks a node to open its display panel or open its settings menu. Changing a setting while a preset runs sends only the fields you changed, and the node applies it once it finishes its current input (from 4.2.0). From 4.3.0, the window for adding a node shows each setting's unit and range, an ⓘ with its full description, and recommendations for this Jetson and model in orange or red with **Apply recommended**; a setting marked **Own input only** works only on what is wired into that node. The settings window of a running node shows the settings it was loaded with, read-only.
 - **Node Status**: Each node shows a short status under its name, such as the resolution and frames per second of a camera. A long line ends with … ; hover over it to read the whole text. Nodes developed by Advantech carry an **Advantech** label.
 - **Adding a Camera**: When you add a `VideoSource` node, its Input list shows the USB cameras that are connected now. A camera with several sensors, such as an Intel RealSense, has one video device per sensor (depth, infrared, colour); Edge Agent switches to the colour one of the same camera and shows a notice (from 4.1.1).
 
@@ -66,7 +66,7 @@ The Advantech Edge Agent user interface is a web-based environment for building 
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-- **Start**: Opening the sidebar loads nothing. **Start** loads AI Support's own model (Qwen3.8-27B-NVFP4, about 2 minutes, roughly 40 GB of memory). It stops when you press **Close AI Support**, or after 15 minutes without use.
+- **Start**: Opening the sidebar loads nothing. **Start** loads AI Support's own model: from 4.3.0 Qwen4-35B-A3B with thinking (about 5 minutes on Jetson AGX Thor, 38.4 GB of memory); the menu next to **Start** can choose Qwen3.8-27B instead (thinking off). It stops when you press **Close AI Support**, or after 15 minutes without use.
 - **Checks**: Check 1 (nodes and settings) and check 2 (connections) run after every change. For check 3, AI Support asks your permission, then runs a copy of the draft in Edge Agent for a few minutes, watches every connection and loads your pipeline again.
 - **Save as preset** writes `presets/<name>.json` (it asks before replacing one); **Run it** saves the draft and loads it.
 - **Loading a preset while AI Support is idle** first asks: Close AI Support and load / Load anyway / Cancel. A second model loading next to AI Support's can take many minutes.

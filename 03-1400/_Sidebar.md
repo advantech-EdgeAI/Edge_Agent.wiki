@@ -13,7 +13,8 @@
         <td align="center"><!-- NEXT CHAPTER -->
                 <img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <img height="30px" src="https://www.svgrepo.com/show/450662/blank.svg"></a></td>
+                <a class="hlink" href="03.15-preset-projects">
+                <img height="30px" src="https://www.svgrepo.com/show/355627/arrow-right-solid.svg" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <details ><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -73,6 +74,7 @@
 &emsp;&ensp;&hairsp;[3.12&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;PCB Inspection Scene Description](03.12-preset-projects#312pcb-inspection-scene-description)<br>
 &emsp;&ensp;&hairsp;[3.13&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;Auto-Labeling](03.13-preset-projects#313auto-labeling)<br>
 &emsp;&ensp;&hairsp;[3.14&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;Cosmos3 Video Generation](03.14-preset-projects#314cosmos3-video-generation)<br>
+&emsp;&ensp;&hairsp;[3.15&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;vLLM FineTune](03.15-preset-projects#315vllm-finetune)<br>
 </details><!--               🟩🟩🟩 -->
 
 <!-- APPENDICES -->

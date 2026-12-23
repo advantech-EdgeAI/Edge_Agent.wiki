@@ -56,13 +56,13 @@ The table below explains the key features of each preset project.
     </tr>
     <tr>
       <td><strong>Camera Agent with Tool Calling</strong></td>
-      <td>vLLM (Qwen3.8-27B-NVFP4) & Tools_Hub</td>
+      <td>vLLM & Tools_Hub</td>
       <td>Answer questions about what the camera sees and track objects.</td>
       <td>The agent reads live camera frames when needed, tracks objects by name or by a box it draws, and asks before risky actions.</td>
     </tr>
     <tr>
       <td><strong>Voice Agent with Wake Word</strong></td>
-      <td>vLLM (Qwen3.8-27B-NVFP4), Whisper & Kokoro TTS</td>
+      <td>vLLM, Whisper & Kokoro TTS</td>
       <td>Talk to the camera agent.</td>
       <td>Wake word, speech recognition and short spoken answers in Chinese and English.</td>
     </tr>
@@ -89,6 +89,12 @@ The table below explains the key features of each preset project.
       <td>Cosmos3-Nano</td>
       <td>Generate pictures and short videos.</td>
       <td>Text to picture, or animates an uploaded picture into a short video.</td>
+    </tr>
+    <tr>
+      <td><strong>vLLM FineTune</strong></td>
+      <td>vLLM (Cosmos-Reason2-2B)</td>
+      <td>Teach a VLM your own scenes.</td>
+      <td>Label pictures in Label Studio, train a LoRA adapter on the Jetson, and load it in a detection preset.</td>
     </tr>
   </tbody>
 </table>
